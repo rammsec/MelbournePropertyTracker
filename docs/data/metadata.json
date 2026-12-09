@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-08T06:55:58.161041+00:00",
-  "total_active_listings": 452,
+  "updated_at_utc": "2026-12-09T05:12:00.454513+00:00",
+  "total_active_listings": 456,
   "total_settled_sales": 540,
   "avm_metrics": {
     "model_backend": "HistGradientBoostingRegressor",
@@ -43,7 +43,7 @@
     "Castran Gilbert"
   ],
   "agency_counts": {
-    "Ray White": 142,
+    "Ray White": 146,
     "Barry Plant": 10,
     "Jellis Craig": 10,
     "Nelson Alexander": 10,
@@ -77,9 +77,9 @@
     "Castran Gilbert": 10
   },
   "risk_summary": {
-    "Low Risk (Accurate Guide)": 245,
-    "Moderate Underquoting Risk": 28,
-    "High Underquoting Risk": 37,
-    "Distressed / Urgent Seller Deal": 142
+    "Distressed / Urgent Seller Deal": 148,
+    "Low Risk (Accurate Guide)": 242,
+    "High Underquoting Risk": 38,
+    "Moderate Underquoting Risk": 28
   }
 }
