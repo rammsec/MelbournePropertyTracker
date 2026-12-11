@@ -1,5 +1,5 @@
 # Melbourne Property Market Daily Intelligence Digest
-**Generated**: 10 December 2026, 09:05 UTC  
+**Generated**: 11 December 2026, 10:41 UTC  
 **Active Listings Scraped**: 453 | **Settled Sales in AVM**: 540  
 **AVM Model**: HistGradientBoostingRegressor ($R^2$: 0.915, MAPE: 9.97%)  
 **Agencies Included**: Ray White, Barry Plant, Jellis Craig, Nelson Alexander, Buxton Real Estate, McGrath Estate Agents, Belle Property, Marshall White, Kay & Burton, RT Edgar, Fletchers Real Estate, Biggin & Scott, Hockingstuart, Harcourts, Woodards, Hodges Real Estate, Gary Peer & Associates, Miles Real Estate, Jas Stephens, Compton Green, Village Real Estate, WHITEFOX Real Estate, VICPROP, Little Real Estate, Dingle Partners, MICM Real Estate, Lucas Real Estate, OBrien Real Estate, Stone Real Estate, LJ Hooker, First National Real Estate, Castran Gilbert
@@ -24,11 +24,11 @@
 
 | Suburb | Address | Guide | AVM Fair Value | Discount Gap | Agency | Red Flag / Due Diligence |
 |---|---|---|---|---|---|---|
-| **Southbank** | 1506/56 Dorcas Street, Southbank | $560,000 - $615,000 | $821,000 | **+33.5%** | Ray White (Southbank/CBD) | ✅ Clean Profile (Standard Due Diligence) |
-| **Melbourne** | 2205/228 La Trobe Street, Melbourne | $390,000 - $420,000 | $746,000 | **+77.6%** | Ray White (Southbank/CBD) | Windowless Room / Compact Layout Risk |
-| **Melbourne** | 313/108 Flinders Street, Melbourne | $390,000 - $410,000 | $746,000 | **+82.0%** | Ray White (Southbank/CBD) | Windowless Room / Compact Layout Risk |
-| **Southbank** | 48/38 Kavanagh Street, Southbank | $560,000 - $616,000 | $821,000 | **+33.3%** | Ray White (Southbank/CBD) | ✅ Clean Profile (Standard Due Diligence) |
-| **Southbank** | 67/99 Whiteman Street, Southbank | $500,000 - $550,000 | $821,000 | **+49.3%** | Ray White (Southbank/CBD) | Windowless Room / Compact Layout Risk |
+| **Footscray** | 34 Cramer Street | $1,480,000 - $1,600,000 | $1,607,000 | **+0.4%** | Nelson Alexander | Stale Listing / Multiple Price Cuts |
+| **Yarraville** | 88 Blyth Street | $1,300,000 - $1,400,000 | $1,604,000 | **+14.6%** | Buxton Real Estate | Stale Listing / Multiple Price Cuts |
+| **Sunshine West** | Unit 4, 155 Murray Road | $330,000 - $360,000 | $424,000 | **+17.8%** | Kay & Burton | Windowless Room / Compact Layout Risk |
+| **St Kilda** | 180 Warrigal Road | $1,920,000 - $2,070,000 | $2,781,000 | **+34.4%** | Hockingstuart | Main Road / Traffic Noise | Old Building / Reno or Easements Needed |
+| **Docklands** | Unit 3, 63 Barkly Street | $530,000 - $570,000 | $751,000 | **+31.8%** | Hodges Real Estate | Windowless Room / Compact Layout Risk | High Owners Corp / Cladding Check |
 
 ---
 
