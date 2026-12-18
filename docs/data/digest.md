@@ -1,6 +1,6 @@
 # Melbourne Property Market Daily Intelligence Digest
-**Generated**: 17 December 2026, 23:58 UTC  
-**Active Listings Scraped**: 453 | **Settled Sales in AVM**: 540  
+**Generated**: 18 December 2026, 23:58 UTC  
+**Active Listings Scraped**: 448 | **Settled Sales in AVM**: 540  
 **AVM Model**: HistGradientBoostingRegressor ($R^2$: 0.915, MAPE: 9.97%)  
 **Agencies Included**: Ray White, Barry Plant, Jellis Craig, Nelson Alexander, Buxton Real Estate, McGrath Estate Agents, Belle Property, Marshall White, Kay & Burton, RT Edgar, Fletchers Real Estate, Biggin & Scott, Hockingstuart, Harcourts, Woodards, Hodges Real Estate, Gary Peer & Associates, Miles Real Estate, Jas Stephens, Compton Green, Village Real Estate, WHITEFOX Real Estate, VICPROP, Little Real Estate, Dingle Partners, MICM Real Estate, Lucas Real Estate, OBrien Real Estate, Stone Real Estate, LJ Hooker, First National Real Estate, Castran Gilbert
 
@@ -11,11 +11,11 @@
 
 | Suburb | Address | Quoted Guide | AVM Fair Value | Underquoting Gap | Agency | Flag / Risk |
 |---|---|---|---|---|---|---|
+| **Melbourne** | 820/800 Swanston Street, Carlton | $150,000 - $165,000 | $746,000 | **+352.1%** | Ray White (Southbank/CBD) | Windowless Room / Compact Layout Risk |
 | **Southbank** | 906W/42-48 Balston Street, Southbank | $300,000 - $330,000 | $821,000 | **+148.8%** | Ray White (Southbank/CBD) | Windowless Room / Compact Layout Risk |
+| **Southbank** | 2809/135 City Road, Southbank | $340,000 | $821,000 | **+141.5%** | Ray White (Southbank/CBD) | Windowless Room / Compact Layout Risk |
 | **Southbank** | 1902/58 Clarke Street, Southbank | $315,000 - $345,000 | $821,000 | **+138.0%** | Ray White (Southbank/CBD) | Windowless Room / Compact Layout Risk |
 | **Southbank** | 1716/39 Coventry Street, Southbank | $320,000 - $352,000 | $821,000 | **+133.2%** | Ray White (Southbank/CBD) | Windowless Room / Compact Layout Risk |
-| **Melbourne** | 504/233 Collins Street, Melbourne | $295,000 - $320,000 | $746,000 | **+133.1%** | Ray White (Southbank/CBD) | Windowless Room / Compact Layout Risk |
-| **Southbank** | 2809/135 City Road, Southbank | $330,000 to $360,000 | $821,000 | **+128.1%** | Ray White (Southbank/CBD) | Windowless Room / Compact Layout Risk |
 
 ---
 
@@ -24,11 +24,11 @@
 
 | Suburb | Address | Guide | AVM Fair Value | Discount Gap | Agency | Red Flag / Due Diligence |
 |---|---|---|---|---|---|---|
-| **Footscray** | 34 Cramer Street | $1,480,000 - $1,600,000 | $1,607,000 | **+0.4%** | Nelson Alexander | Stale Listing / Multiple Price Cuts |
-| **Yarraville** | 88 Blyth Street | $1,300,000 - $1,400,000 | $1,604,000 | **+14.6%** | Buxton Real Estate | Stale Listing / Multiple Price Cuts |
-| **Sunshine West** | Unit 4, 155 Murray Road | $330,000 - $360,000 | $424,000 | **+17.8%** | Kay & Burton | Windowless Room / Compact Layout Risk |
-| **St Kilda** | 180 Warrigal Road | $1,920,000 - $2,070,000 | $2,781,000 | **+34.4%** | Hockingstuart | Main Road / Traffic Noise | Old Building / Reno or Easements Needed |
-| **Docklands** | Unit 3, 63 Barkly Street | $530,000 - $570,000 | $751,000 | **+31.8%** | Hodges Real Estate | Windowless Room / Compact Layout Risk | High Owners Corp / Cladding Check |
+| **Southbank** | 3703/245 City Road, Southbank | $520,000 - $570,000 | $821,000 | **+44.0%** | Ray White (Southbank/CBD) | ✅ Clean Profile (Standard Due Diligence) |
+| **Southbank** | 2706/60 Kavanagh Street, Southbank | $395,000 to $434,000 | $821,000 | **+89.2%** | Ray White (Southbank/CBD) | Windowless Room / Compact Layout Risk |
+| **Melbourne** | 820/800 Swanston Street, Carlton | $150,000 - $165,000 | $746,000 | **+352.1%** | Ray White (Southbank/CBD) | Windowless Room / Compact Layout Risk |
+| **Melbourne** | 813/11 Shamrock Street, Abbotsford | $300,000 - $330,000 | $746,000 | **+126.1%** | Ray White (Southbank/CBD) | Windowless Room / Compact Layout Risk |
+| **Southbank** | 1506/56 Dorcas Street, Southbank | $560,000 - $615,000 | $821,000 | **+33.5%** | Ray White (Southbank/CBD) | ✅ Clean Profile (Standard Due Diligence) |
 
 ---
 
@@ -37,8 +37,8 @@
 
 | Suburb | Address | Beds/Baths | Top Guide | AVM Fair Value | Cash-to-Close (5% Dep) | Status |
 |---|---|---|---|---|---|---|
+| **Melbourne** | 820/800 Swanston Street, Carlton | 2B / 1Ba | $165,000 | $746,000 | **$10,850** | Distressed / Urgent Seller Deal |
 | **Melbourne** | 504/233 Collins Street, Melbourne | 2B / 1Ba | $320,000 | $746,000 | **$18,600** | Distressed / Urgent Seller Deal |
 | **Melbourne** | 813/11 Shamrock Street, Abbotsford | 2B / 1Ba | $330,000 | $746,000 | **$19,100** | Distressed / Urgent Seller Deal |
 | **Southbank** | 906W/42-48 Balston Street, Southbank | 2B / 1Ba | $330,000 | $821,000 | **$19,100** | Distressed / Urgent Seller Deal |
-| **Melbourne** | 2204/27 Little Collins Street, Melbourne | 2B / 1Ba | $340,000 | $746,000 | **$19,600** | Distressed / Urgent Seller Deal |
-| **Southbank** | 1902/58 Clarke Street, Southbank | 2B / 1Ba | $345,000 | $821,000 | **$19,850** | Distressed / Urgent Seller Deal |
+| **Southbank** | 2809/135 City Road, Southbank | 2B / 1Ba | $340,000 | $821,000 | **$19,600** | Distressed / Urgent Seller Deal |
