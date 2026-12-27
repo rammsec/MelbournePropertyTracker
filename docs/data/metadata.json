@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T00:43:16.479686+00:00",
+  "updated_at_utc": "2026-12-27T00:12:13.576678+00:00",
   "total_active_listings": 447,
   "total_settled_sales": 540,
   "avm_metrics": {
@@ -77,9 +77,9 @@
     "Castran Gilbert": 10
   },
   "risk_summary": {
-    "Distressed / Urgent Seller Deal": 150,
     "Low Risk (Accurate Guide)": 232,
     "Moderate Underquoting Risk": 28,
-    "High Underquoting Risk": 37
+    "High Underquoting Risk": 37,
+    "Distressed / Urgent Seller Deal": 150
   }
 }
